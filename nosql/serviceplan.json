@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "674b7eb05bd2312d16571281"
+  },
+  "PlanID": 1,
+  "PlanName": "Kayleigh",
+  "PlanType": " Premium",
+  "Price": 16357,
+  "EnergyLimit": 340
+},
+{
+  "_id": {
+    "$oid": "674b7eb05bd2312d16571282"
+  },
+  "PlanID": 2,
+  "PlanName": "Buster",
+  "PlanType": "Basic",
+  "Price": 10389,
+  "EnergyLimit": 349
+},
+{
+  "_id": {
+    "$oid": "674b7eb05bd2312d16571283"
+  },
+  "PlanID": 3,
+  "PlanName": "Kian",
+  "PlanType": " Unlimited",
+  "Price": 18476,
+  "EnergyLimit": 210
+}]

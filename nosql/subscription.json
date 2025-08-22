@@ -1,0 +1,700 @@
+[{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571285"
+  },
+  "SubscriptionID": 1302,
+  "UserID": 6,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1972-12-28T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2004-07-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571286"
+  },
+  "SubscriptionID": 1588,
+  "UserID": 14,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1992-03-16T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2021-10-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571287"
+  },
+  "SubscriptionID": 1670,
+  "UserID": 29,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1973-10-08T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2023-05-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571288"
+  },
+  "SubscriptionID": 1766,
+  "UserID": 39,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1977-10-12T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1989-08-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571289"
+  },
+  "SubscriptionID": 1851,
+  "UserID": 38,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1983-09-07T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2020-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657128a"
+  },
+  "SubscriptionID": 1942,
+  "UserID": 31,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "2021-06-12T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2003-11-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657128b"
+  },
+  "SubscriptionID": 2109,
+  "UserID": 11,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1996-04-06T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1978-09-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657128c"
+  },
+  "SubscriptionID": 2139,
+  "UserID": 13,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "2002-08-12T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1994-07-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657128d"
+  },
+  "SubscriptionID": 2562,
+  "UserID": 15,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1970-10-13T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1996-04-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657128e"
+  },
+  "SubscriptionID": 2573,
+  "UserID": 7,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1988-12-15T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2019-09-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657128f"
+  },
+  "SubscriptionID": 2621,
+  "UserID": 46,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "2001-08-31T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2003-09-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571290"
+  },
+  "SubscriptionID": 2641,
+  "UserID": 28,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1989-10-09T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2015-07-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571291"
+  },
+  "SubscriptionID": 2661,
+  "UserID": 30,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1994-11-22T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2013-07-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571292"
+  },
+  "SubscriptionID": 2682,
+  "UserID": 10,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1982-09-27T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2005-02-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571293"
+  },
+  "SubscriptionID": 2893,
+  "UserID": 17,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1991-03-19T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1970-04-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571294"
+  },
+  "SubscriptionID": 3129,
+  "UserID": 22,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1983-02-06T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2017-08-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571295"
+  },
+  "SubscriptionID": 3359,
+  "UserID": 37,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1973-06-01T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2010-01-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571296"
+  },
+  "SubscriptionID": 3499,
+  "UserID": 48,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2004-11-30T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2014-08-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571297"
+  },
+  "SubscriptionID": 3523,
+  "UserID": 5,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1975-04-04T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2019-04-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571298"
+  },
+  "SubscriptionID": 3560,
+  "UserID": 34,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1993-02-05T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2021-06-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d16571299"
+  },
+  "SubscriptionID": 3653,
+  "UserID": 20,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1976-10-18T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1993-11-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657129a"
+  },
+  "SubscriptionID": 3774,
+  "UserID": 25,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "2013-10-27T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1981-09-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657129b"
+  },
+  "SubscriptionID": 4066,
+  "UserID": 40,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1995-02-28T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2014-05-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657129c"
+  },
+  "SubscriptionID": 4383,
+  "UserID": 35,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1976-06-20T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1984-03-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657129d"
+  },
+  "SubscriptionID": 4490,
+  "UserID": 44,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1987-10-06T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1997-07-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657129e"
+  },
+  "SubscriptionID": 4577,
+  "UserID": 26,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1985-11-29T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1985-09-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d1657129f"
+  },
+  "SubscriptionID": 4664,
+  "UserID": 12,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2008-09-06T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2012-07-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a0"
+  },
+  "SubscriptionID": 4691,
+  "UserID": 24,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2014-04-12T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2020-12-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a1"
+  },
+  "SubscriptionID": 4894,
+  "UserID": 23,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1992-11-26T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1984-03-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a2"
+  },
+  "SubscriptionID": 5258,
+  "UserID": 21,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2019-10-30T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2021-01-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a3"
+  },
+  "SubscriptionID": 5582,
+  "UserID": 27,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2002-04-30T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1974-11-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a4"
+  },
+  "SubscriptionID": 5614,
+  "UserID": 42,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2015-03-14T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1980-03-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a5"
+  },
+  "SubscriptionID": 6225,
+  "UserID": 2,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "2007-01-13T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1998-12-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a6"
+  },
+  "SubscriptionID": 6469,
+  "UserID": 19,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1992-05-14T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1970-02-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a7"
+  },
+  "SubscriptionID": 6740,
+  "UserID": 1,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1972-11-03T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2017-05-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a8"
+  },
+  "SubscriptionID": 6792,
+  "UserID": 8,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1998-05-24T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1979-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712a9"
+  },
+  "SubscriptionID": 6796,
+  "UserID": 49,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1997-04-22T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1997-09-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712aa"
+  },
+  "SubscriptionID": 7198,
+  "UserID": 33,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1999-10-07T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2003-02-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712ab"
+  },
+  "SubscriptionID": 7410,
+  "UserID": 47,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "2010-10-05T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1999-03-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712ac"
+  },
+  "SubscriptionID": 7543,
+  "UserID": 4,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1999-05-30T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1988-03-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712ad"
+  },
+  "SubscriptionID": 8109,
+  "UserID": 18,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "2017-11-11T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2009-06-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712ae"
+  },
+  "SubscriptionID": 8178,
+  "UserID": 43,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "2007-12-24T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1989-03-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712af"
+  },
+  "SubscriptionID": 8414,
+  "UserID": 9,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1976-04-28T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1970-08-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b0"
+  },
+  "SubscriptionID": 8462,
+  "UserID": 45,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1989-08-16T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1985-10-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b1"
+  },
+  "SubscriptionID": 8965,
+  "UserID": 50,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "2002-03-28T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2009-12-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b2"
+  },
+  "SubscriptionID": 9228,
+  "UserID": 41,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "2015-10-11T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1993-10-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b3"
+  },
+  "SubscriptionID": 9254,
+  "UserID": 3,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1996-05-23T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "2014-12-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b4"
+  },
+  "SubscriptionID": 9679,
+  "UserID": 32,
+  "PlanID": 2,
+  "SubscriptionStartDate": {
+    "$date": "1986-09-01T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1979-06-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b5"
+  },
+  "SubscriptionID": 9751,
+  "UserID": 16,
+  "PlanID": 1,
+  "SubscriptionStartDate": {
+    "$date": "1999-08-10T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1983-04-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "674b7ebe5bd2312d165712b6"
+  },
+  "SubscriptionID": 9859,
+  "UserID": 36,
+  "PlanID": 3,
+  "SubscriptionStartDate": {
+    "$date": "1976-10-17T00:00:00.000Z"
+  },
+  "SubscriptionEndDate": {
+    "$date": "1993-08-12T00:00:00.000Z"
+  }
+}]

@@ -1,0 +1,500 @@
+[{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571111"
+  },
+  "BookingID": 1008,
+  "UserID": 18,
+  "ChargerID": 244,
+  "StartTime": "1981-04-22 08:22:50",
+  "EndTime": "2005-12-05 04:01:13"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571112"
+  },
+  "BookingID": 1009,
+  "UserID": 25,
+  "ChargerID": 289,
+  "StartTime": "2012-09-07 10:45:03",
+  "EndTime": "2002-12-17 14:45:23"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571113"
+  },
+  "BookingID": 1072,
+  "UserID": 48,
+  "ChargerID": 477,
+  "StartTime": "1974-11-01 15:54:52",
+  "EndTime": "2006-01-13 22:52:33"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571114"
+  },
+  "BookingID": 1103,
+  "UserID": 44,
+  "ChargerID": 444,
+  "StartTime": "1995-06-21 06:09:03",
+  "EndTime": "2013-04-17 19:49:31"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571115"
+  },
+  "BookingID": 1177,
+  "UserID": 22,
+  "ChargerID": 277,
+  "StartTime": "2011-08-19 04:13:47",
+  "EndTime": "1979-04-12 03:02:01"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571116"
+  },
+  "BookingID": 1186,
+  "UserID": 13,
+  "ChargerID": 220,
+  "StartTime": "1975-11-23 07:07:07",
+  "EndTime": "2006-03-20 00:56:05"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571117"
+  },
+  "BookingID": 1412,
+  "UserID": 2,
+  "ChargerID": 103,
+  "StartTime": "2008-12-07 09:10:45",
+  "EndTime": "1986-04-04 10:00:16"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571118"
+  },
+  "BookingID": 1446,
+  "UserID": 10,
+  "ChargerID": 191,
+  "StartTime": "1999-08-16 10:12:06",
+  "EndTime": "2021-09-15 00:57:01"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571119"
+  },
+  "BookingID": 1498,
+  "UserID": 31,
+  "ChargerID": 320,
+  "StartTime": "2012-01-15 19:11:48",
+  "EndTime": "1985-04-11 18:04:11"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657111a"
+  },
+  "BookingID": 1511,
+  "UserID": 35,
+  "ChargerID": 358,
+  "StartTime": "2019-04-05 16:55:30",
+  "EndTime": "1981-07-13 03:20:54"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657111b"
+  },
+  "BookingID": 1518,
+  "UserID": 43,
+  "ChargerID": 441,
+  "StartTime": "1985-09-09 09:13:19",
+  "EndTime": "2000-04-16 17:45:02"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657111c"
+  },
+  "BookingID": 1520,
+  "UserID": 12,
+  "ChargerID": 217,
+  "StartTime": "1971-09-23 10:28:33",
+  "EndTime": "1972-02-23 12:46:53"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657111d"
+  },
+  "BookingID": 1581,
+  "UserID": 20,
+  "ChargerID": 260,
+  "StartTime": "1974-02-12 06:31:16",
+  "EndTime": "1985-11-11 10:59:43"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657111e"
+  },
+  "BookingID": 1611,
+  "UserID": 11,
+  "ChargerID": 195,
+  "StartTime": "1984-07-01 03:50:05",
+  "EndTime": "1973-04-25 14:22:56"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657111f"
+  },
+  "BookingID": 1633,
+  "UserID": 38,
+  "ChargerID": 387,
+  "StartTime": "2023-01-05 16:45:14",
+  "EndTime": "1972-05-18 09:34:39"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571120"
+  },
+  "BookingID": 1786,
+  "UserID": 17,
+  "ChargerID": 240,
+  "StartTime": "1992-06-18 14:32:38",
+  "EndTime": "1994-02-15 18:53:10"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571121"
+  },
+  "BookingID": 1947,
+  "UserID": 33,
+  "ChargerID": 331,
+  "StartTime": "2007-06-23 10:34:09",
+  "EndTime": "1976-09-29 18:44:00"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571122"
+  },
+  "BookingID": 2061,
+  "UserID": 30,
+  "ChargerID": 318,
+  "StartTime": "2001-08-12 20:31:11",
+  "EndTime": "2015-03-21 16:01:57"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571123"
+  },
+  "BookingID": 2173,
+  "UserID": 15,
+  "ChargerID": 229,
+  "StartTime": "2009-01-30 01:37:04",
+  "EndTime": "2013-08-06 06:28:44"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571124"
+  },
+  "BookingID": 2244,
+  "UserID": 26,
+  "ChargerID": 291,
+  "StartTime": "1972-02-07 19:18:21",
+  "EndTime": "2003-11-17 00:43:22"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571125"
+  },
+  "BookingID": 2251,
+  "UserID": 37,
+  "ChargerID": 369,
+  "StartTime": "2009-06-16 03:57:24",
+  "EndTime": "1972-06-08 22:31:54"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571126"
+  },
+  "BookingID": 2254,
+  "UserID": 39,
+  "ChargerID": 414,
+  "StartTime": "2009-01-29 21:15:21",
+  "EndTime": "1993-02-21 02:22:41"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571127"
+  },
+  "BookingID": 2527,
+  "UserID": 19,
+  "ChargerID": 255,
+  "StartTime": "1993-10-12 23:12:51",
+  "EndTime": "2014-04-14 12:08:47"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571128"
+  },
+  "BookingID": 2558,
+  "UserID": 8,
+  "ChargerID": 169,
+  "StartTime": "2023-10-22 17:08:07",
+  "EndTime": "2008-01-09 19:15:29"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571129"
+  },
+  "BookingID": 2608,
+  "UserID": 50,
+  "ChargerID": 492,
+  "StartTime": "2006-03-29 06:36:55",
+  "EndTime": "1988-09-18 12:53:22"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657112a"
+  },
+  "BookingID": 2753,
+  "UserID": 27,
+  "ChargerID": 299,
+  "StartTime": "1988-08-30 19:22:00",
+  "EndTime": "2022-01-16 15:31:59"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657112b"
+  },
+  "BookingID": 2910,
+  "UserID": 46,
+  "ChargerID": 464,
+  "StartTime": "1980-01-29 07:55:20",
+  "EndTime": "1972-04-02 15:58:26"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657112c"
+  },
+  "BookingID": 2977,
+  "UserID": 47,
+  "ChargerID": 469,
+  "StartTime": "1976-02-19 16:45:58",
+  "EndTime": "1985-05-03 18:06:39"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657112d"
+  },
+  "BookingID": 2993,
+  "UserID": 45,
+  "ChargerID": 463,
+  "StartTime": "2010-08-01 09:58:56",
+  "EndTime": "1994-10-28 23:50:58"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657112e"
+  },
+  "BookingID": 3091,
+  "UserID": 7,
+  "ChargerID": 166,
+  "StartTime": "2006-03-31 20:54:49",
+  "EndTime": "1971-12-06 07:50:56"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657112f"
+  },
+  "BookingID": 3092,
+  "UserID": 24,
+  "ChargerID": 285,
+  "StartTime": "2022-10-19 12:21:29",
+  "EndTime": "1981-01-11 18:29:34"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571130"
+  },
+  "BookingID": 3180,
+  "UserID": 16,
+  "ChargerID": 230,
+  "StartTime": "2000-03-12 21:18:07",
+  "EndTime": "2010-12-21 00:43:47"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571131"
+  },
+  "BookingID": 3190,
+  "UserID": 9,
+  "ChargerID": 179,
+  "StartTime": "2001-06-22 04:06:34",
+  "EndTime": "2004-09-25 02:06:05"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571132"
+  },
+  "BookingID": 3197,
+  "UserID": 49,
+  "ChargerID": 479,
+  "StartTime": "2014-05-16 16:20:43",
+  "EndTime": "2004-07-12 22:36:40"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571133"
+  },
+  "BookingID": 3214,
+  "UserID": 34,
+  "ChargerID": 355,
+  "StartTime": "2024-01-21 15:50:45",
+  "EndTime": "2023-04-05 21:22:52"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571134"
+  },
+  "BookingID": 3242,
+  "UserID": 14,
+  "ChargerID": 226,
+  "StartTime": "2022-06-24 15:17:20",
+  "EndTime": "1994-06-21 19:42:11"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571135"
+  },
+  "BookingID": 3256,
+  "UserID": 42,
+  "ChargerID": 433,
+  "StartTime": "1975-04-12 23:39:53",
+  "EndTime": "1993-11-02 22:34:51"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571136"
+  },
+  "BookingID": 3290,
+  "UserID": 40,
+  "ChargerID": 421,
+  "StartTime": "1989-10-13 11:57:48",
+  "EndTime": "1991-09-10 04:47:08"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571137"
+  },
+  "BookingID": 3308,
+  "UserID": 23,
+  "ChargerID": 278,
+  "StartTime": "2012-03-31 22:43:06",
+  "EndTime": "2022-12-03 08:25:18"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571138"
+  },
+  "BookingID": 3325,
+  "UserID": 36,
+  "ChargerID": 360,
+  "StartTime": "1992-06-14 00:35:03",
+  "EndTime": "1993-08-25 18:22:36"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571139"
+  },
+  "BookingID": 3343,
+  "UserID": 32,
+  "ChargerID": 328,
+  "StartTime": "1988-02-09 13:26:29",
+  "EndTime": "1999-11-06 17:01:24"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657113a"
+  },
+  "BookingID": 3387,
+  "UserID": 6,
+  "ChargerID": 164,
+  "StartTime": "2009-05-14 07:32:04",
+  "EndTime": "2002-01-20 22:27:55"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657113b"
+  },
+  "BookingID": 3414,
+  "UserID": 28,
+  "ChargerID": 303,
+  "StartTime": "1985-03-12 15:00:58",
+  "EndTime": "2002-07-03 22:31:06"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657113c"
+  },
+  "BookingID": 3429,
+  "UserID": 29,
+  "ChargerID": 317,
+  "StartTime": "2011-11-01 00:57:35",
+  "EndTime": "2003-10-26 06:41:50"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657113d"
+  },
+  "BookingID": 3544,
+  "UserID": 21,
+  "ChargerID": 275,
+  "StartTime": "1970-08-16 02:25:18",
+  "EndTime": "1994-06-23 17:37:23"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657113e"
+  },
+  "BookingID": 3611,
+  "UserID": 3,
+  "ChargerID": 109,
+  "StartTime": "2007-10-26 11:16:58",
+  "EndTime": "1995-04-30 19:08:20"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d1657113f"
+  },
+  "BookingID": 3642,
+  "UserID": 1,
+  "ChargerID": 100,
+  "StartTime": "1985-12-29 00:29:57",
+  "EndTime": "1994-08-16 04:12:09"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571140"
+  },
+  "BookingID": 3676,
+  "UserID": 41,
+  "ChargerID": 432,
+  "StartTime": "1992-10-31 00:17:01",
+  "EndTime": "1986-12-27 21:10:48"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571141"
+  },
+  "BookingID": 3923,
+  "UserID": 5,
+  "ChargerID": 157,
+  "StartTime": "1970-01-20 12:44:16",
+  "EndTime": "1988-02-10 15:25:22"
+},
+{
+  "_id": {
+    "$oid": "674b7dc85bd2312d16571142"
+  },
+  "BookingID": 3997,
+  "UserID": 4,
+  "ChargerID": 148,
+  "StartTime": "1971-07-10 01:26:11",
+  "EndTime": "1991-08-30 10:52:02"
+}]

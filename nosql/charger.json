@@ -1,0 +1,400 @@
+[{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657114f"
+  },
+  "ChargerID": 100,
+  "StationID": 420,
+  "ChargingSpeed": 97
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571150"
+  },
+  "ChargerID": 103,
+  "StationID": 524,
+  "ChargingSpeed": 82
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571151"
+  },
+  "ChargerID": 109,
+  "StationID": 599,
+  "ChargingSpeed": 88
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571152"
+  },
+  "ChargerID": 148,
+  "StationID": 601,
+  "ChargingSpeed": 62
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571153"
+  },
+  "ChargerID": 157,
+  "StationID": 336,
+  "ChargingSpeed": 61
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571154"
+  },
+  "ChargerID": 164,
+  "StationID": 382,
+  "ChargingSpeed": 62
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571155"
+  },
+  "ChargerID": 166,
+  "StationID": 467,
+  "ChargingSpeed": 56
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571156"
+  },
+  "ChargerID": 169,
+  "StationID": 354,
+  "ChargingSpeed": 100
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571157"
+  },
+  "ChargerID": 179,
+  "StationID": 331,
+  "ChargingSpeed": 93
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571158"
+  },
+  "ChargerID": 191,
+  "StationID": 549,
+  "ChargingSpeed": 89
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571159"
+  },
+  "ChargerID": 195,
+  "StationID": 368,
+  "ChargingSpeed": 69
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657115a"
+  },
+  "ChargerID": 217,
+  "StationID": 673,
+  "ChargingSpeed": 65
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657115b"
+  },
+  "ChargerID": 220,
+  "StationID": 399,
+  "ChargingSpeed": 72
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657115c"
+  },
+  "ChargerID": 226,
+  "StationID": 384,
+  "ChargingSpeed": 84
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657115d"
+  },
+  "ChargerID": 229,
+  "StationID": 430,
+  "ChargingSpeed": 73
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657115e"
+  },
+  "ChargerID": 230,
+  "StationID": 535,
+  "ChargingSpeed": 57
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657115f"
+  },
+  "ChargerID": 240,
+  "StationID": 332,
+  "ChargingSpeed": 91
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571160"
+  },
+  "ChargerID": 244,
+  "StationID": 585,
+  "ChargingSpeed": 84
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571161"
+  },
+  "ChargerID": 255,
+  "StationID": 506,
+  "ChargingSpeed": 61
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571162"
+  },
+  "ChargerID": 260,
+  "StationID": 618,
+  "ChargingSpeed": 56
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571163"
+  },
+  "ChargerID": 275,
+  "StationID": 644,
+  "ChargingSpeed": 99
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571164"
+  },
+  "ChargerID": 277,
+  "StationID": 453,
+  "ChargingSpeed": 61
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571165"
+  },
+  "ChargerID": 278,
+  "StationID": 386,
+  "ChargingSpeed": 50
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571166"
+  },
+  "ChargerID": 285,
+  "StationID": 425,
+  "ChargingSpeed": 50
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571167"
+  },
+  "ChargerID": 289,
+  "StationID": 672,
+  "ChargingSpeed": 59
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571168"
+  },
+  "ChargerID": 291,
+  "StationID": 687,
+  "ChargingSpeed": 79
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571169"
+  },
+  "ChargerID": 299,
+  "StationID": 379,
+  "ChargingSpeed": 52
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657116a"
+  },
+  "ChargerID": 303,
+  "StationID": 473,
+  "ChargingSpeed": 91
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657116b"
+  },
+  "ChargerID": 317,
+  "StationID": 305,
+  "ChargingSpeed": 88
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657116c"
+  },
+  "ChargerID": 318,
+  "StationID": 380,
+  "ChargingSpeed": 81
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657116d"
+  },
+  "ChargerID": 320,
+  "StationID": 385,
+  "ChargingSpeed": 50
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657116e"
+  },
+  "ChargerID": 328,
+  "StationID": 554,
+  "ChargingSpeed": 65
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657116f"
+  },
+  "ChargerID": 331,
+  "StationID": 569,
+  "ChargingSpeed": 76
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571170"
+  },
+  "ChargerID": 355,
+  "StationID": 628,
+  "ChargingSpeed": 93
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571171"
+  },
+  "ChargerID": 358,
+  "StationID": 433,
+  "ChargingSpeed": 90
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571172"
+  },
+  "ChargerID": 360,
+  "StationID": 500,
+  "ChargingSpeed": 82
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571173"
+  },
+  "ChargerID": 369,
+  "StationID": 357,
+  "ChargingSpeed": 86
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571174"
+  },
+  "ChargerID": 387,
+  "StationID": 350,
+  "ChargingSpeed": 80
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571175"
+  },
+  "ChargerID": 414,
+  "StationID": 597,
+  "ChargingSpeed": 86
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571176"
+  },
+  "ChargerID": 421,
+  "StationID": 424,
+  "ChargingSpeed": 54
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571177"
+  },
+  "ChargerID": 432,
+  "StationID": 503,
+  "ChargingSpeed": 97
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571178"
+  },
+  "ChargerID": 433,
+  "StationID": 657,
+  "ChargingSpeed": 74
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571179"
+  },
+  "ChargerID": 441,
+  "StationID": 536,
+  "ChargingSpeed": 63
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657117a"
+  },
+  "ChargerID": 444,
+  "StationID": 662,
+  "ChargingSpeed": 94
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657117b"
+  },
+  "ChargerID": 463,
+  "StationID": 487,
+  "ChargingSpeed": 83
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657117c"
+  },
+  "ChargerID": 464,
+  "StationID": 567,
+  "ChargingSpeed": 80
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657117d"
+  },
+  "ChargerID": 469,
+  "StationID": 555,
+  "ChargingSpeed": 88
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657117e"
+  },
+  "ChargerID": 477,
+  "StationID": 676,
+  "ChargingSpeed": 53
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d1657117f"
+  },
+  "ChargerID": 479,
+  "StationID": 621,
+  "ChargingSpeed": 52
+},
+{
+  "_id": {
+    "$oid": "674b7e5c5bd2312d16571180"
+  },
+  "ChargerID": 492,
+  "StationID": 686,
+  "ChargingSpeed": 93
+}]

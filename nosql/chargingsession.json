@@ -1,0 +1,500 @@
+[{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571182"
+  },
+  "SessionID": 339,
+  "BookingID": 1518,
+  "StartTime": "2007-08-17 11:07:38",
+  "EndTime": "2014-01-12 19:16:42",
+  "TotalCost": 1529
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571183"
+  },
+  "SessionID": 347,
+  "BookingID": 2910,
+  "StartTime": "2001-05-20 10:53:05",
+  "EndTime": "1983-11-03 19:15:19",
+  "TotalCost": 4906
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571184"
+  },
+  "SessionID": 357,
+  "BookingID": 1177,
+  "StartTime": "2018-02-28 15:44:16",
+  "EndTime": "1992-06-14 09:47:24",
+  "TotalCost": 1276
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571185"
+  },
+  "SessionID": 364,
+  "BookingID": 2977,
+  "StartTime": "2011-08-14 00:58:54",
+  "EndTime": "2020-04-11 22:04:52",
+  "TotalCost": 2628
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571186"
+  },
+  "SessionID": 367,
+  "BookingID": 3387,
+  "StartTime": "1978-03-23 05:19:49",
+  "EndTime": "2000-04-14 23:00:05",
+  "TotalCost": 3433
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571187"
+  },
+  "SessionID": 377,
+  "BookingID": 2061,
+  "StartTime": "2017-08-03 15:00:53",
+  "EndTime": "2016-04-16 05:40:03",
+  "TotalCost": 3221
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571188"
+  },
+  "SessionID": 389,
+  "BookingID": 3180,
+  "StartTime": "1977-02-09 12:52:47",
+  "EndTime": "2016-06-27 10:05:11",
+  "TotalCost": 4718
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571189"
+  },
+  "SessionID": 392,
+  "BookingID": 2251,
+  "StartTime": "2020-01-21 09:38:39",
+  "EndTime": "2007-03-08 20:22:45",
+  "TotalCost": 2402
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657118a"
+  },
+  "SessionID": 399,
+  "BookingID": 2753,
+  "StartTime": "1976-04-06 17:06:03",
+  "EndTime": "2021-01-26 06:34:37",
+  "TotalCost": 4464
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657118b"
+  },
+  "SessionID": 405,
+  "BookingID": 1633,
+  "StartTime": "1990-10-10 13:44:43",
+  "EndTime": "1993-08-17 17:04:24",
+  "TotalCost": 1776
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657118c"
+  },
+  "SessionID": 410,
+  "BookingID": 2527,
+  "StartTime": "2004-04-19 14:18:29",
+  "EndTime": "1995-11-21 14:08:03",
+  "TotalCost": 3422
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657118d"
+  },
+  "SessionID": 412,
+  "BookingID": 1009,
+  "StartTime": "1975-05-28 10:51:30",
+  "EndTime": "2022-04-03 00:47:18",
+  "TotalCost": 4001
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657118e"
+  },
+  "SessionID": 423,
+  "BookingID": 2608,
+  "StartTime": "2014-12-04 03:11:11",
+  "EndTime": "1981-05-22 15:16:17",
+  "TotalCost": 2329
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657118f"
+  },
+  "SessionID": 424,
+  "BookingID": 3197,
+  "StartTime": "2006-05-12 14:05:40",
+  "EndTime": "2023-11-22 06:26:01",
+  "TotalCost": 1146
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571190"
+  },
+  "SessionID": 442,
+  "BookingID": 1947,
+  "StartTime": "1989-02-08 08:32:13",
+  "EndTime": "1985-06-22 23:29:04",
+  "TotalCost": 1438
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571191"
+  },
+  "SessionID": 444,
+  "BookingID": 3997,
+  "StartTime": "2023-02-04 04:42:17",
+  "EndTime": "2004-03-08 20:49:03",
+  "TotalCost": 2360
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571192"
+  },
+  "SessionID": 446,
+  "BookingID": 3642,
+  "StartTime": "1999-07-03 06:41:41",
+  "EndTime": "1978-07-01 20:05:40",
+  "TotalCost": 2356
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571193"
+  },
+  "SessionID": 459,
+  "BookingID": 1446,
+  "StartTime": "1987-04-06 03:11:20",
+  "EndTime": "2006-07-08 02:30:40",
+  "TotalCost": 3100
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571194"
+  },
+  "SessionID": 465,
+  "BookingID": 1412,
+  "StartTime": "1988-02-06 10:27:09",
+  "EndTime": "1981-01-29 19:24:42",
+  "TotalCost": 4796
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571195"
+  },
+  "SessionID": 472,
+  "BookingID": 3429,
+  "StartTime": "1993-05-05 17:23:37",
+  "EndTime": "1972-03-29 18:39:41",
+  "TotalCost": 4760
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571196"
+  },
+  "SessionID": 476,
+  "BookingID": 3923,
+  "StartTime": "2001-11-25 06:45:50",
+  "EndTime": "1976-12-28 19:12:43",
+  "TotalCost": 3608
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571197"
+  },
+  "SessionID": 489,
+  "BookingID": 3091,
+  "StartTime": "2006-02-05 07:12:00",
+  "EndTime": "1982-07-26 13:42:18",
+  "TotalCost": 4389
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571198"
+  },
+  "SessionID": 491,
+  "BookingID": 1581,
+  "StartTime": "2018-07-09 10:44:42",
+  "EndTime": "1983-04-28 10:12:40",
+  "TotalCost": 2805
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d16571199"
+  },
+  "SessionID": 502,
+  "BookingID": 3214,
+  "StartTime": "2022-12-15 09:06:26",
+  "EndTime": "1993-12-15 11:17:14",
+  "TotalCost": 1089
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657119a"
+  },
+  "SessionID": 505,
+  "BookingID": 3325,
+  "StartTime": "2009-12-29 10:44:56",
+  "EndTime": "1980-01-02 10:34:53",
+  "TotalCost": 1807
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657119b"
+  },
+  "SessionID": 506,
+  "BookingID": 1786,
+  "StartTime": "2000-09-19 18:42:27",
+  "EndTime": "1976-06-05 02:48:29",
+  "TotalCost": 2537
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657119c"
+  },
+  "SessionID": 508,
+  "BookingID": 1498,
+  "StartTime": "1990-12-08 16:17:51",
+  "EndTime": "1999-08-19 19:18:25",
+  "TotalCost": 1229
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657119d"
+  },
+  "SessionID": 514,
+  "BookingID": 1520,
+  "StartTime": "2021-06-06 21:26:41",
+  "EndTime": "2012-08-01 00:44:04",
+  "TotalCost": 2774
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657119e"
+  },
+  "SessionID": 525,
+  "BookingID": 3544,
+  "StartTime": "2013-03-06 10:22:22",
+  "EndTime": "1991-04-28 06:27:08",
+  "TotalCost": 1691
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d1657119f"
+  },
+  "SessionID": 537,
+  "BookingID": 3092,
+  "StartTime": "2004-06-18 16:04:59",
+  "EndTime": "1978-08-10 03:27:33",
+  "TotalCost": 2875
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a0"
+  },
+  "SessionID": 542,
+  "BookingID": 2244,
+  "StartTime": "1985-01-20 04:41:06",
+  "EndTime": "2003-01-09 00:26:26",
+  "TotalCost": 3567
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a1"
+  },
+  "SessionID": 544,
+  "BookingID": 3676,
+  "StartTime": "2024-06-18 00:09:36",
+  "EndTime": "2004-06-26 18:54:09",
+  "TotalCost": 4032
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a2"
+  },
+  "SessionID": 548,
+  "BookingID": 3242,
+  "StartTime": "1974-12-22 20:24:54",
+  "EndTime": "1988-09-14 13:50:53",
+  "TotalCost": 3691
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a3"
+  },
+  "SessionID": 551,
+  "BookingID": 2173,
+  "StartTime": "1983-05-08 09:12:48",
+  "EndTime": "1991-03-17 15:25:51",
+  "TotalCost": 2865
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a4"
+  },
+  "SessionID": 556,
+  "BookingID": 3611,
+  "StartTime": "2019-11-03 21:10:38",
+  "EndTime": "1976-08-01 22:33:04",
+  "TotalCost": 1972
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a5"
+  },
+  "SessionID": 561,
+  "BookingID": 3343,
+  "StartTime": "2022-01-21 00:19:44",
+  "EndTime": "1970-08-22 10:00:17",
+  "TotalCost": 4784
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a6"
+  },
+  "SessionID": 563,
+  "BookingID": 1103,
+  "StartTime": "2011-10-26 16:36:19",
+  "EndTime": "2020-09-05 20:59:41",
+  "TotalCost": 2959
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a7"
+  },
+  "SessionID": 568,
+  "BookingID": 3190,
+  "StartTime": "1996-01-05 21:14:36",
+  "EndTime": "1998-12-06 05:49:34",
+  "TotalCost": 4186
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a8"
+  },
+  "SessionID": 579,
+  "BookingID": 3256,
+  "StartTime": "2010-02-22 06:01:28",
+  "EndTime": "1977-03-12 21:47:38",
+  "TotalCost": 3101
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711a9"
+  },
+  "SessionID": 580,
+  "BookingID": 1511,
+  "StartTime": "1982-10-22 06:59:39",
+  "EndTime": "2007-03-22 13:11:50",
+  "TotalCost": 1734
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711aa"
+  },
+  "SessionID": 582,
+  "BookingID": 2254,
+  "StartTime": "2014-07-10 22:33:02",
+  "EndTime": "1994-09-23 19:17:03",
+  "TotalCost": 4813
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711ab"
+  },
+  "SessionID": 583,
+  "BookingID": 1186,
+  "StartTime": "2007-10-29 05:12:44",
+  "EndTime": "1991-06-02 05:54:49",
+  "TotalCost": 4053
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711ac"
+  },
+  "SessionID": 592,
+  "BookingID": 1008,
+  "StartTime": "1993-09-10 00:07:12",
+  "EndTime": "1985-09-05 21:43:38",
+  "TotalCost": 4836
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711ad"
+  },
+  "SessionID": 604,
+  "BookingID": 2558,
+  "StartTime": "1989-07-09 20:32:57",
+  "EndTime": "2006-12-03 04:39:46",
+  "TotalCost": 2217
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711ae"
+  },
+  "SessionID": 617,
+  "BookingID": 1611,
+  "StartTime": "2015-03-18 14:57:45",
+  "EndTime": "1996-04-13 20:25:56",
+  "TotalCost": 4467
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711af"
+  },
+  "SessionID": 624,
+  "BookingID": 1072,
+  "StartTime": "1990-10-26 00:47:45",
+  "EndTime": "1988-05-19 07:53:12",
+  "TotalCost": 4138
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711b0"
+  },
+  "SessionID": 676,
+  "BookingID": 3308,
+  "StartTime": "1987-07-15 05:39:01",
+  "EndTime": "2000-08-19 03:42:26",
+  "TotalCost": 3922
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711b1"
+  },
+  "SessionID": 681,
+  "BookingID": 3290,
+  "StartTime": "1986-04-09 02:43:29",
+  "EndTime": "2009-11-05 17:55:37",
+  "TotalCost": 2082
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711b2"
+  },
+  "SessionID": 691,
+  "BookingID": 2993,
+  "StartTime": "1992-07-08 18:32:31",
+  "EndTime": "1992-11-01 08:33:42",
+  "TotalCost": 1363
+},
+{
+  "_id": {
+    "$oid": "674b7e695bd2312d165711b3"
+  },
+  "SessionID": 697,
+  "BookingID": 3414,
+  "StartTime": "2017-09-23 15:32:19",
+  "EndTime": "1978-07-30 02:09:58",
+  "TotalCost": 3954
+}]

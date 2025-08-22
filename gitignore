@@ -1,0 +1,22 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+.venv/
+*.log
+
+# Backup / temp files
+*.bak
+*.backup
+
+# IDE configs
+.vscode/
+.idea/

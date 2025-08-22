@@ -1,0 +1,350 @@
+[{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711b5"
+  },
+  "VehicleID": 193,
+  "UserID": 1
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711b6"
+  },
+  "VehicleID": 188,
+  "UserID": 2
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711b7"
+  },
+  "VehicleID": 114,
+  "UserID": 3
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711b8"
+  },
+  "VehicleID": 106,
+  "UserID": 4
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711b9"
+  },
+  "VehicleID": 125,
+  "UserID": 5
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711ba"
+  },
+  "VehicleID": 173,
+  "UserID": 6
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711bb"
+  },
+  "VehicleID": 120,
+  "UserID": 7
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711bc"
+  },
+  "VehicleID": 147,
+  "UserID": 8
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711bd"
+  },
+  "VehicleID": 160,
+  "UserID": 9
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711be"
+  },
+  "VehicleID": 131,
+  "UserID": 10
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711bf"
+  },
+  "VehicleID": 123,
+  "UserID": 11
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c0"
+  },
+  "VehicleID": 127,
+  "UserID": 12
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c1"
+  },
+  "VehicleID": 151,
+  "UserID": 13
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c2"
+  },
+  "VehicleID": 104,
+  "UserID": 14
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c3"
+  },
+  "VehicleID": 107,
+  "UserID": 15
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c4"
+  },
+  "VehicleID": 200,
+  "UserID": 16
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c5"
+  },
+  "VehicleID": 133,
+  "UserID": 17
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c6"
+  },
+  "VehicleID": 142,
+  "UserID": 18
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c7"
+  },
+  "VehicleID": 170,
+  "UserID": 19
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c8"
+  },
+  "VehicleID": 165,
+  "UserID": 20
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711c9"
+  },
+  "VehicleID": 163,
+  "UserID": 21
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711ca"
+  },
+  "VehicleID": 146,
+  "UserID": 22
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711cb"
+  },
+  "VehicleID": 122,
+  "UserID": 23
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711cc"
+  },
+  "VehicleID": 161,
+  "UserID": 24
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711cd"
+  },
+  "VehicleID": 103,
+  "UserID": 25
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711ce"
+  },
+  "VehicleID": 129,
+  "UserID": 26
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711cf"
+  },
+  "VehicleID": 110,
+  "UserID": 27
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d0"
+  },
+  "VehicleID": 109,
+  "UserID": 28
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d1"
+  },
+  "VehicleID": 100,
+  "UserID": 29
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d2"
+  },
+  "VehicleID": 137,
+  "UserID": 30
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d3"
+  },
+  "VehicleID": 117,
+  "UserID": 31
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d4"
+  },
+  "VehicleID": 182,
+  "UserID": 32
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d5"
+  },
+  "VehicleID": 179,
+  "UserID": 33
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d6"
+  },
+  "VehicleID": 112,
+  "UserID": 34
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d7"
+  },
+  "VehicleID": 169,
+  "UserID": 35
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d8"
+  },
+  "VehicleID": 168,
+  "UserID": 36
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711d9"
+  },
+  "VehicleID": 156,
+  "UserID": 37
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711da"
+  },
+  "VehicleID": 141,
+  "UserID": 38
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711db"
+  },
+  "VehicleID": 198,
+  "UserID": 39
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711dc"
+  },
+  "VehicleID": 197,
+  "UserID": 40
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711dd"
+  },
+  "VehicleID": 145,
+  "UserID": 41
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711de"
+  },
+  "VehicleID": 183,
+  "UserID": 42
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711df"
+  },
+  "VehicleID": 139,
+  "UserID": 43
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e0"
+  },
+  "VehicleID": 119,
+  "UserID": 44
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e1"
+  },
+  "VehicleID": 175,
+  "UserID": 45
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e2"
+  },
+  "VehicleID": 132,
+  "UserID": 46
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e3"
+  },
+  "VehicleID": 167,
+  "UserID": 47
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e4"
+  },
+  "VehicleID": 184,
+  "UserID": 48
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e5"
+  },
+  "VehicleID": 180,
+  "UserID": 49
+},
+{
+  "_id": {
+    "$oid": "674b7e7e5bd2312d165711e6"
+  },
+  "VehicleID": 136,
+  "UserID": 50
+}]
