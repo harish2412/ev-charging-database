@@ -3,3 +3,6 @@ SQLAlchemy
 pymongo
 jupyter
 python-dotenv
+pymysql
+pandas
+matplotlib

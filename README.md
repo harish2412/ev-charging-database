@@ -1,95 +1,100 @@
-# EV Charging Database Project
+# EV Charging Database
 
-**Author:** Harish Padmanabhan  
+A database design for an e-bike charging service at metro stations. The same model is built twice, once as a MySQL schema and once as MongoDB collections. The repo has the ER diagram, ten SQL queries, and two notebooks that query both databases from Python.
 
-This project models an EV charging management system with both **relational (MySQL)** and **NoSQL (MongoDB)** approaches.  
-It includes schema design, queries, NoSQL collections, Python connectivity, and ER diagrams.
+## Data model
 
----
+![ER diagram](docs/er_diagram.png)
 
-## 📂 Project Structure
-```
-sql/                # MySQL schema and queries
-nosql/              # MongoDB collection exports (JSON)
-notebooks/          # Python notebooks (MySQL + MongoDB)
-docs/               # ER diagrams
-README.md           # Project overview
-.gitignore          # Git ignore rules
-requirements.txt    # Python dependencies
-.env.example        # Environment variable template
-LICENSE             # Open-source license
-```
+The schema has 11 tables.
 
----
+- `users` own e-bikes (`ebike`) and make bookings.
+- A `booking` reserves a `charger`, and each charger belongs to a `metrostation`.
+- Each booking can have charging sessions (`chargingsession`) with a total cost, and payments (`payment`).
+- Users subscribe to service plans through `subscription`. Each `serviceplan` has a type, a price, and an energy limit.
+- Technicians (`technician`) are linked to the stations they maintain through the `maintained` table.
 
-## ⚡ MySQL (Schema + Queries)
+`sql/schema.sql` was exported from MySQL Workbench and creates the tables in a database called `ev_charging_db`. The editable model is `docs/er_diagram.mwb`.
 
-**Create schema:**
+## Queries
+
+`sql/queries.sql` has ten queries. Each one uses a different SQL feature.
+
+| # | Feature | What it finds |
+|---|---|---|
+| 1 | Simple select | Every user's name and contact number |
+| 2 | Aggregate | Total charging revenue per station |
+| 3 | Joins | Average and total charging cost per user |
+| 4 | Nested query | Users on a plan priced above the average plan |
+| 5 | Correlated query | Users on the most common plan type |
+| 6 | ALL | Users with the most bookings |
+| 7 | EXISTS | Users who booked at a station kept by a technician skilled in Mechanical |
+| 8 | UNION | Chargers at maintained stations or used in bookings |
+| 9 | Subquery in SELECT | Each user's booking count |
+| 10 | Subquery with DATEDIFF | Users whose subscription is longer than average |
+
+## MongoDB
+
+`nosql/` holds one Extended JSON export per collection, 11 in all. Each collection has 50 documents except `serviceplan`, which has 3. The MySQL schema ships empty, so only the MongoDB side comes with data.
+
+## Notebooks
+
+`notebooks/mysql_connection.ipynb` connects to MySQL with SQLAlchemy and PyMySQL. It runs queries 2, 3, and 9 and plots the results with pandas and matplotlib.
+
+`notebooks/mongodb_implementation.ipynb` connects to MongoDB with PyMongo. It finds one user's bookings, available technicians with a given skill, and subscriptions that end after 2020.
+
+The notebooks use the database names `dmaProjectFinal` for MySQL and `dmaProject` for MongoDB. If you built the databases with the steps below, change both to `ev_charging_db` in the first cell.
+
+## How to run
+
+You need MySQL and MongoDB running locally.
+
+Create the MySQL schema and run the queries from the MySQL shell.
+
 ```sql
 SOURCE sql/schema.sql;
-```
-
-**Run example queries:**
-```sql
 SOURCE sql/queries.sql;
 ```
 
-> Note: schema is empty by default; add your own data or imports for meaningful query results.
+Import the MongoDB collections.
 
----
-
-## 🍃 MongoDB (NoSQL Collections)
-
-JSON exports are in `nosql/` (Default Extended JSON). Import into a DB named `ev_charging_db`.
-
-**Bash:**
 ```bash
-DB=ev_charging_db
 for f in nosql/*.json; do
-  coll=$(basename "$f" .json)
-  mongoimport --db "$DB" --collection "$coll" --file "$f" --jsonArray
+  mongoimport --db ev_charging_db --collection "$(basename "$f" .json)" --file "$f" --jsonArray
 done
 ```
 
-**PowerShell:**
+On Windows PowerShell use this instead.
+
 ```powershell
-$DB = "ev_charging_db"
 Get-ChildItem nosql/*.json | ForEach-Object {
-  $name = $_.BaseName
-  mongoimport --db $DB --collection $name --file $_.FullName --jsonArray
+  mongoimport --db ev_charging_db --collection $_.BaseName --file $_.FullName --jsonArray
 }
 ```
 
----
+Set up Python and the MySQL password.
 
-## 📓 Notebooks
-- `notebooks/mysql_connection.ipynb` → MySQL connection + sample queries  
-- `notebooks/mongodb_implementation.ipynb` → MongoDB operations  
-
-Use `.env` (from `.env.example`) to configure database credentials.
-
----
-
-## 📊 ERD
-- `docs/er_diagram.mwb` → editable MySQL Workbench model  
-- `docs/er_diagram.png` → exported diagram image  
-
----
-
-## 🔧 Setup
-Install dependencies:
 ```bash
 pip install -r requirements.txt
+cp .env.example .env
 ```
 
-Copy `.env.example` → `.env` and update values:
-```env
-MYSQL_URI=mysql+mysqlconnector://user:pass@localhost:3306/ev_charging_db
-MONGO_URI=mongodb://localhost:27017
-MONGO_DB=ev_charging_db
+Put your MySQL root password in `MYSQL_PASSWORD` in `.env`. The MySQL notebook connects as `root` on `127.0.0.1`. Then open the notebooks in Jupyter.
+
+## Project structure
+
 ```
-
----
-
-## 📜 License
-This project is licensed under the MIT License — see [LICENSE](LICENSE).
+sql/
+  schema.sql                     MySQL schema exported from Workbench
+  queries.sql                    The ten queries
+nosql/                           One JSON export per MongoDB collection
+notebooks/
+  mysql_connection.ipynb         Runs and plots three SQL queries
+  mongodb_implementation.ipynb   Runs three MongoDB queries
+docs/
+  er_diagram.mwb                 MySQL Workbench model
+  er_diagram.png                 Exported ER diagram
+.env.example                     Template for .env
+requirements.txt
+LICENSE                          MIT
+```

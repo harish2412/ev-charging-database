@@ -20,3 +20,6 @@ __pycache__/
 # IDE configs
 .vscode/
 .idea/
+
+CLAUDE.md
+.claude/
